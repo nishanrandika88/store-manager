@@ -1,1 +1,1 @@
-# store-manager
+# react-admin-panel
